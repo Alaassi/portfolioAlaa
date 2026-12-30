@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alaa Sassi — Portfolio Ingénierie Robotique, Embarqué, IoT &amp; IA</title>
+  <meta name="description" content="Portfolio technique d'Alaa Sassi, élève ingénieure en Systèmes Embarqués et IoT : 26 projets en robotique autonome, embarqué temps réel, CAN/AUTOSAR, IIoT, maintenance prédictive, vision par ordinateur, RAG et Blockchain, avec 19 démonstrations vidéo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Accueil Alaa Sassi">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">ALAA SASSI</span>
+        <span class="brand-tag">ROBOTIQUE // EMB // IoT // IA</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#phares">Projets phares</a>
+        <a href="#demos">Démonstrations</a>
+        <a href="#projets">Tous les projets</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#competences">Compétences</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Changer le thème clair ou sombre" title="Basculer thème clair/sombre">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm" href="#demos">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+          <span id="navDemoCount">19</span> Démos vidéo
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#phares">Projets phares</a>
+      <a href="#demos">Démonstrations vidéo</a>
+      <a href="#projets">Tous les projets</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#competences">Compétences</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Ingénierie Systèmes Embarqués, Robotique &amp; IoT · PFE 2027
+          </div>
+          <h1>
+            De la <span class="accent-teal">robotique &amp; couche capteur</span> jusqu'à
+            <span class="accent-amber">l'IA embarquée</span> et la supervision.
+          </h1>
+          <p class="hero-lead">
+            Je suis <strong>Alaa Sassi</strong>, élève ingénieure en <strong>Systèmes Embarqués et IoT</strong> à l'ISIMG Gabès.
+            Je conçois des systèmes complets <em>perception → communication sécurisée → décision ML → actionnement &amp; alerte</em>
+            pour la robotique mobile, l'IoT industriel, l'automobile et la santé connectée.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projets">Explorer les <span id="heroTotalCount">26</span> projets</a>
+            <a class="btn btn-secondary" href="#demos">Voir les <span id="heroDemoCount">19</span> démonstrations</a>
+            <a class="btn btn-ghost" href="#contact">Me contacter</a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Chiffres clés">
+            <div class="metric-card">
+              <span class="metric-val" id="metricProjectCount">26</span>
+              <span class="metric-lbl">Projets réalisés</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-val" id="metricDemoCount">19</span>
+              <span class="metric-lbl">Démonstrations vidéo</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-val">97% / 0.99</span>
+              <span class="metric-lbl">Précision RF &amp; ROC-AUC IIoT</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-val">5</span>
+              <span class="metric-lbl">Pôles : Robotique, Embarqué, IIoT, IA, Web3</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Navigation rapide par domaine">
+          <div class="panel-header">
+            <div class="panel-dots"><span></span><span></span><span></span></div>
+            <span class="mono panel-title">system_domains.overview</span>
+          </div>
+          <div class="panel-body">
+            <div class="domain-jump-list">
+              <button class="domain-jump" data-filter="robotics" type="button">
+                <span class="dj-badge robotics">ROBOTIQUE</span>
+                <div>
+                  <strong>Robotique &amp; Systèmes Autonomes</strong>
+                  <small>RoboGuard AI, Finger Vision Gestes, HeadPose RPi 4, Somnolence</small>
+                </div>
+                <span class="dj-count" data-count-for="robotics">4</span>
+              </button>
+              <button class="domain-jump" data-filter="embedded" type="button">
+                <span class="dj-badge embedded">HW / CAN</span>
+                <div>
+                  <strong>Embarqué, PCB &amp; Automatisme</strong>
+                  <small>ESP32, STM32 FreeRTOS, KiCad, AUTOSAR C, Siemens S7-1200</small>
+                </div>
+                <span class="dj-count" data-count-for="embedded">8</span>
+              </button>
+              <button class="domain-jump" data-filter="iot" type="button">
+                <span class="dj-badge iot">IIoT / SCADA</span>
+                <div>
+                  <strong>IoT Industriel, Santé &amp; Maintenance</strong>
+                  <small>IndustriGuard IIoT, MQTT/TLS, Node-RED, TimescaleDB, n8n, Flutter</small>
+                </div>
+                <span class="dj-count" data-count-for="iot">7</span>
+              </button>
+              <button class="domain-jump" data-filter="ai" type="button">
+                <span class="dj-badge ai">IA / VISION</span>
+                <div>
+                  <strong>IA, Vision par Ordinateur &amp; RAG</strong>
+                  <small>PatchCore Câbles, YOLOX, Assistant RAG FAISS, Autoencodeur MNIST</small>
+                </div>
+                <span class="dj-count" data-count-for="ai">4</span>
+              </button>
+              <button class="domain-jump" data-filter="web" type="button">
+                <span class="dj-badge web">WEB / WEB3</span>
+                <div>
+                  <strong>Web, Docker &amp; Blockchain</strong>
+                  <small>Solidity Hardhat, Portail CRC PHP/MySQL/GPS, Docker Compose</small>
+                </div>
+                <span class="dj-count" data-count-for="web">3</span>
+              </button>
+            </div>
+            <div class="panel-footer mono">
+              <span>OBJECTIF : PFE 2027</span>
+              <span>STATUT : OPÉRATIONNEL</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projets Phares -->
+    <section class="section" id="phares">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Sélection technique</span>
+            <h2>Projets phares &amp; réalisations majeures</h2>
+          </div>
+          <p class="section-desc">
+            Réalisations représentatives unissant robotique autonome, vision embarquée, conception matérielle, cybersécurité CAN et maintenance prédictive.
+          </p>
+        </div>
+        <div class="featured-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <!-- Démonstrations Vidéo -->
+    <section class="section section-alt" id="demos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Preuves &amp; Tests en Conditions Réelles</span>
+            <h2>Démonstrations vidéo de mes projets (<span id="demoVisibleCount">19</span>)</h2>
+          </div>
+          <div class="demo-filter-bar" id="demoFilterBar" role="tablist" aria-label="Filtrer les démonstrations vidéo">
+            <button class="demo-filter-pill active" data-demo-filter="all" type="button">Toutes</button>
+            <button class="demo-filter-pill" data-demo-filter="robotics" type="button">Robotique</button>
+            <button class="demo-filter-pill" data-demo-filter="embedded" type="button">Embarqué &amp; CAO</button>
+            <button class="demo-filter-pill" data-demo-filter="iot" type="button">IoT &amp; IIoT</button>
+            <button class="demo-filter-pill" data-demo-filter="ai" type="button">IA &amp; Vision</button>
+            <button class="demo-filter-pill" data-demo-filter="web" type="button">Web3</button>
+          </div>
+        </div>
+
+        <div class="demo-theater" id="demoTheater">
+          <div class="theater-player-wrap">
+            <video id="theaterVideo" controls playsinline preload="metadata"></video>
+          </div>
+          <div class="theater-info">
+            <div class="theater-meta">
+              <span class="dj-badge" id="theaterBadge">DEMO</span>
+              <span class="mono theater-counter" id="theaterCounter">1 / 20</span>
+            </div>
+            <h3 id="theaterTitle"></h3>
+            <p id="theaterDesc"></p>
+            <div class="tag-row" id="theaterTags"></div>
+            <div class="theater-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="theaterProjectBtn">Ouvrir la fiche projet complète</button>
+              <div class="theater-nav-btns">
+                <button type="button" class="icon-btn" id="prevDemoBtn" aria-label="Démonstration précédente" title="Précédent">←</button>
+                <button type="button" class="icon-btn" id="nextDemoBtn" aria-label="Démonstration suivante" title="Suivant">→</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="demo-strip" id="demoStrip" aria-label="Sélectionner une démonstration vidéo"></div>
+      </div>
+    </section>
+
+    <!-- Tous les Projets -->
+    <section class="section" id="projets">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Catalogue complet · Projets &amp; Réalisations</span>
+            <h2>Toutes mes réalisations (<span id="visibleCount">26</span>)</h2>
+          </div>
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="17" height="17"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="projectSearch" placeholder="Filtrer par techno, capteur, protocole (ex: Robot, PatchCore, ESP32, CAN...)" aria-label="Rechercher un projet" />
+            <button type="button" id="clearFilters" class="clear-btn" hidden>Réinitialiser</button>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filtrer les projets par domaine">
+          <button class="filter-pill active" data-filter="all" type="button">Tous <span class="pill-count" data-count-for="all">26</span></button>
+          <button class="filter-pill" data-filter="robotics" type="button">Robotique <span class="pill-count" data-count-for="robotics">4</span></button>
+          <button class="filter-pill" data-filter="embedded" type="button">Embarqué &amp; Automatisme <span class="pill-count" data-count-for="embedded">8</span></button>
+          <button class="filter-pill" data-filter="iot" type="button">IoT &amp; Maintenance <span class="pill-count" data-count-for="iot">7</span></button>
+          <button class="filter-pill" data-filter="ai" type="button">IA, Vision &amp; RAG <span class="pill-count" data-count-for="ai">4</span></button>
+          <button class="filter-pill" data-filter="web" type="button">Web &amp; Blockchain <span class="pill-count" data-count-for="web">3</span></button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <p>Aucun projet ne correspond à votre recherche actuelle.</p>
+          <button type="button" class="btn btn-secondary btn-sm" id="resetEmptyBtn">Afficher tous les projets</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parcours -->
+    <section class="section section-alt" id="parcours">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Expériences &amp; Formation</span>
+            <h2>Parcours académique et professionnel</h2>
+          </div>
+        </div>
+
+        <div class="timeline-layout">
+          <div class="timeline-col">
+            <h3 class="col-title">Expériences professionnelles</h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <span class="tl-date mono">Juil. – Août 2026</span>
+                <h4>GE Vernova — Stage en Systèmes Embarqués</h4>
+                <p class="tl-sub">Surveillance d'équipements industriels</p>
+                <ul>
+                  <li>Prototype ESP32 multi-capteurs : méthane (MQ-4/MQ-6), pression (BMP280), vibration (MPU6050) avec alarmes et LED adressables.</li>
+                  <li>Communication MQTT sécurisée par <strong>TLS</strong> et authentification <strong>HMAC-SHA256</strong>, supervision Node-RED avec historisation et alertes email.</li>
+                  <li>Évaluation d'un modèle <strong>Random Forest</strong> : <strong>97 % de précision</strong> sur jeu de test synthétique.</li>
+                </ul>
+              </article>
+
+              <article class="timeline-item">
+                <span class="tl-date mono">Juil. 2025</span>
+                <h4>STEG Gabès — Stage en Développement Logiciel</h4>
+                <p class="tl-sub">Gestion des incidents sur le réseau électrique</p>
+                <ul>
+                  <li>Application web PHP/MySQL de gestion des incidents CRC et de maintenance.</li>
+                  <li>Géolocalisation GPS des pannes, gestion multi-rôles (agents de maintenance/surveillance), notifications email (PHPMailer) et génération PDF (Dompdf).</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <div class="timeline-col">
+            <h3 class="col-title">Formation &amp; Engagement</h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <span class="tl-date mono">2025 – 2027</span>
+                <h4>Cycle Ingénieur — Systèmes Embarqués et IoT</h4>
+                <p class="tl-sub">ISIMG Gabès · Diplôme prévu en 2027</p>
+                <p>Spécialisation en robotique intelligente, architectures embarquées temps réel, bus industriels, IoT sécurisé et vision embarquée.</p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="tl-date mono">2023 – 2025</span>
+                <h4>Cycle Préparatoire — Mathématiques et Informatique</h4>
+                <p class="tl-sub">ISIMG Gabès</p>
+                <p>Fondamentaux mathématiques, algorithmique, programmation système et électronique numérique.</p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="tl-date mono">2022</span>
+                <h4>Baccalauréat — Mathématiques</h4>
+                <p class="tl-sub">Tunisie</p>
+              </article>
+            </div>
+
+            <div class="extra-cards">
+              <div class="mini-box">
+                <h5>Vie associative</h5>
+                <p><strong>Club Robotique ENIG</strong> — Câblage &amp; intégration matérielle</p>
+                <p><strong>CRT Gabès</strong> — Membre actif</p>
+              </div>
+              <div class="mini-box">
+                <h5>Langues</h5>
+                <p>Arabe (Natif) · Français (C1) · Anglais (B2) · Italien (Notions)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compétences -->
+    <section class="section" id="competences">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Stack technique</span>
+            <h2>Compétences &amp; Outils</h2>
+          </div>
+          <p class="section-desc">Cliquez sur une compétence pour filtrer instantanément les projets associés.</p>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <div class="skill-group">
+            <h3>Robotique, Embarqué &amp; Automatisme</h3>
+            <div class="skill-tags">
+              <button class="skill-chip" data-skill="ESP32">ESP32</button>
+              <button class="skill-chip" data-skill="STM32">STM32 / FreeRTOS</button>
+              <button class="skill-chip" data-skill="Raspberry Pi">Raspberry Pi 4</button>
+              <button class="skill-chip" data-skill="Hand Tracking">Hand Tracking (21 pts)</button>
+              <button class="skill-chip" data-skill="CAN">Bus CAN / TWAI</button>
+              <button class="skill-chip" data-skill="KiCad">KiCad PCB</button>
+              <button class="skill-chip" data-skill="AUTOSAR">AUTOSAR C</button>
+              <button class="skill-chip" data-skill="TIA Portal">Siemens TIA Portal / S7-1200</button>
+              <button class="skill-chip" data-skill="LabVIEW">LabVIEW</button>
+              <button class="skill-chip" data-skill="SolidWorks">SolidWorks CAO</button>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>IoT Industriel &amp; Sécurité</h3>
+            <div class="skill-tags">
+              <button class="skill-chip" data-skill="MQTT">MQTT / TLS</button>
+              <button class="skill-chip" data-skill="HMAC">HMAC-SHA256 / Fernet</button>
+              <button class="skill-chip" data-skill="Node-RED">Node-RED</button>
+              <button class="skill-chip" data-skill="n8n">n8n Workflows</button>
+              <button class="skill-chip" data-skill="TimescaleDB">TimescaleDB / InfluxDB</button>
+              <button class="skill-chip" data-skill="Grafana">Grafana</button>
+              <button class="skill-chip" data-skill="SCADA">SCADA / EWMA</button>
+              <button class="skill-chip" data-skill="PROFINET">PROFINET / I2C / I2S</button>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>IA, Vision &amp; Data</h3>
+            <div class="skill-tags">
+              <button class="skill-chip" data-skill="PatchCore">PatchCore</button>
+              <button class="skill-chip" data-skill="Scikit-learn">Scikit-learn</button>
+              <button class="skill-chip" data-skill="Random Forest">Random Forest / XGBoost</button>
+              <button class="skill-chip" data-skill="Autoencoder">Autoencoders / MNIST</button>
+              <button class="skill-chip" data-skill="Isolation Forest">Isolation Forest</button>
+              <button class="skill-chip" data-skill="TinyML">TensorFlow Lite Micro</button>
+              <button class="skill-chip" data-skill="OpenCV">OpenCV (YuNet / SFace / HOG)</button>
+              <button class="skill-chip" data-skill="MediaPipe">MediaPipe</button>
+              <button class="skill-chip" data-skill="YOLOX">YOLOX</button>
+              <button class="skill-chip" data-skill="Whisper">Whisper ASR</button>
+              <button class="skill-chip" data-skill="RAG">LangChain / FAISS RAG</button>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Développement, Cloud &amp; Web3</h3>
+            <div class="skill-tags">
+              <button class="skill-chip" data-skill="Python">Python / FastAPI / Flask</button>
+              <button class="skill-chip" data-skill="Streamlit">Streamlit / Plotly</button>
+              <button class="skill-chip" data-skill="PySide6">PySide6 / pyqtgraph</button>
+              <button class="skill-chip" data-skill="Flutter">Flutter / Dart</button>
+              <button class="skill-chip" data-skill="Docker">Docker Compose</button>
+              <button class="skill-chip" data-skill="PHP">PHP / MySQL</button>
+              <button class="skill-chip" data-skill="Solidity">Solidity / Hardhat / Web3</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <span class="eyebrow">Contact &amp; Opportunités PFE 2027</span>
+            <h2>Construisons des systèmes intelligents et fiables.</h2>
+            <p>
+              À la recherche d'un <strong>stage de fin d'études (PFE 2027)</strong> en robotique, systèmes embarqués, IoT industriel
+              ou IA appliquée aux capteurs. Disponible pour échanger sur vos projets et défis techniques.
+            </p>
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="mailto:ala.sassi@isimg.tn">Envoyer un email</a>
+              <button class="btn btn-secondary" type="button" id="copyEmailBtn">Copier ala.sassi@isimg.tn</button>
+            </div>
+          </div>
+          <div class="contact-details mono">
+            <div class="cd-row"><span>LOCALISATION</span><strong>Gabès, Tunisie</strong></div>
+            <div class="cd-row"><span>EMAIL</span><strong>ala.sassi@isimg.tn</strong></div>
+            <div class="cd-row"><span>TÉLÉPHONE</span><strong>+216 28 425 245</strong></div>
+            <div class="cd-row"><span>ÉCOLE</span><strong>ISIMG · Ingénierie Embarqué &amp; IoT</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Alaa Sassi — Portfolio d'ingénierie Robotique, Systèmes Embarqués, IoT &amp; IA.</p>
+      <a href="#top" class="mono">↑ Haut de page</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Fermer la fenêtre">✕</button>
+      <div class="modal-body" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Image Lightbox -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Agrandissement de l'image">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Fermer l'image">✕</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="projects-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
